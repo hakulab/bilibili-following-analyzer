@@ -1,7 +1,6 @@
 addopts
 autouse
 bilibili
-cachix
 capsys
 delenv
 devkit
